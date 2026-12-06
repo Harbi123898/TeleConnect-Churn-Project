@@ -1,0 +1,16 @@
+customer_id,segment_name,contract,tenure_months,num_support_calls,monthly_charges,churn_probability,recommended_action
+TC101817,Heavy-use premium,Month-to-month,5,5.0,88.41,0.6446624612832019,Offer a fixed-term contract upgrade; Arrange a service-recovery call; Provide new-customer onboarding support; Offer a discounted high-usage bundle
+TC101097,Light-use value,Month-to-month,7,6.0,22.94,0.6439869871457655,Offer a fixed-term contract upgrade; Arrange a service-recovery call; Provide new-customer onboarding support; Offer a lower-cost light-usage plan
+TC101986,Heavy-use premium,Month-to-month,3,5.0,103.21,0.6428580812491101,Offer a fixed-term contract upgrade; Arrange a service-recovery call; Provide new-customer onboarding support; Offer a discounted high-usage bundle
+TC101431,Heavy-use premium,Month-to-month,8,6.0,112.03,0.6426700849052077,Offer a fixed-term contract upgrade; Arrange a service-recovery call; Provide new-customer onboarding support; Offer a discounted high-usage bundle
+TC101988,Light-use value,Month-to-month,3,6.0,25.79,0.6419834805414942,Offer a fixed-term contract upgrade; Arrange a service-recovery call; Provide new-customer onboarding support; Offer a lower-cost light-usage plan
+TC100965,Voice-focused,Month-to-month,8,6.0,51.5,0.6408378011035509,Offer a fixed-term contract upgrade; Arrange a service-recovery call; Provide new-customer onboarding support; Offer a discounted voice bundle
+TC101905,Voice-focused,Month-to-month,4,5.0,48.81,0.632111204695343,Offer a fixed-term contract upgrade; Arrange a service-recovery call; Provide new-customer onboarding support; Offer a discounted voice bundle
+TC101090,Heavy-use premium,Month-to-month,1,4.0,119.14,0.6282725234309614,Offer a fixed-term contract upgrade; Arrange a service-recovery call; Provide new-customer onboarding support; Offer a discounted high-usage bundle
+TC101327,Heavy-use premium,Month-to-month,3,2.0,126.38,0.6257036785094207,Offer a fixed-term contract upgrade; Provide new-customer onboarding support; Offer a discounted high-usage bundle
+TC100373,Data-focused,Month-to-month,3,4.0,58.92,0.6141396517747841,Offer a fixed-term contract upgrade; Arrange a service-recovery call; Provide new-customer onboarding support; Offer a better-value data allowance
+TC100458,Light-use value,Month-to-month,5,5.0,26.98,0.6111760448962511,Offer a fixed-term contract upgrade; Arrange a service-recovery call; Provide new-customer onboarding support; Offer a lower-cost light-usage plan
+TC101591,Data-focused,Month-to-month,17,5.0,60.77,0.6105029359112172,Offer a fixed-term contract upgrade; Arrange a service-recovery call; Offer a better-value data allowance
+TC100711,Heavy-use premium,Month-to-month,18,4.0,118.66,0.6087275639618064,Offer a fixed-term contract upgrade; Arrange a service-recovery call; Offer a discounted high-usage bundle
+TC101471,Data-focused,Month-to-month,2,4.0,65.8,0.6071382468725288,Offer a fixed-term contract upgrade; Arrange a service-recovery call; Provide new-customer onboarding support; Offer a better-value data allowance
+TC100531,Heavy-use premium,Month-to-month,9,4.0,96.88,0.6067661816973191,Offer a fixed-term contract upgrade; Arrange a service-recovery call; Provide new-customer onboarding support; Offer a discounted high-usage bundle
